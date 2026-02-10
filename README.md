@@ -94,7 +94,7 @@ Each agent has a **single responsibility**, making the system easy to extend and
 
 ---
 
-## 🖥 Frontend
+## Frontend
 
 **Tech stack**
 
@@ -146,12 +146,12 @@ Each agent has a **single responsibility**, making the system easy to extend and
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone repository
 
 ```bash
-git clone <your-github-repo-url>
+git clone https://github.com/YashLoriya02/swades-support-ai
 cd swades-support-ai
 ```
 
@@ -219,14 +219,14 @@ The system can easily scale to:
 
 ## Demo & Walkthrough
 
-* Loom demo: *(add your Loom URL here)*
-* Live demo: *(if deployed)*
+* Loom demo: *(Loom URL here)*
+* Live demo: *https://swades-support-ai.vercel.app*
 
 ---
 
 ## Time Investment
 
-~ **~12 hours**
+**~12 hours**
 Focused on architecture clarity, UX polish, and production-readiness.
 
 ---
