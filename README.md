@@ -219,7 +219,7 @@ The system can easily scale to:
 
 ## Demo & Walkthrough
 
-* Loom demo: *(Loom URL here)*
+* Loom demo: *https://www.loom.com/share/e0d2f40f3eea48d9b33ce25aa077a249*
 * Live demo: *https://swades-support-ai.vercel.app*
 
 ---
