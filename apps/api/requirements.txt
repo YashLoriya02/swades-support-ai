@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic 
+python-dotenv
+sqlalchemy 
+aiosqlite
+starlette
+sse-starlette
+sentence-transformers
+numpy
+google-genai
