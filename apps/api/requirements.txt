@@ -7,6 +7,6 @@ aiosqlite
 starlette
 sse-starlette
 sentence-transformers
-faiss
+faiss-cpu
 numpy
 google-genai
